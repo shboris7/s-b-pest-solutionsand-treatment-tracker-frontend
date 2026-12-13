@@ -8,7 +8,9 @@ import ClientPage from "./pages/ClientPage";
 import TechnicianPage from "./pages/TechnicianPage";
 import TechnicianDetailPage from "./pages/TechnicianDetailPage";
 import ServiceJobPage from "./pages/ServiceJobPage";
-import ServiceJobFormPage from "./pages/ServiceJobFormPage"; // <-- New Import
+import ServiceJobFormPage from "./pages/ServiceJobFormPage";
+import ServiceJobDetailPage from "./pages/ServiceJobDetailPage";
+import ClientTreatmentLogPage from "./pages/ClientTreatmentLogPage";
 
 function App() {
   return (
@@ -21,7 +23,9 @@ function App() {
         <Route path="technicians" element={<TechnicianPage />} />
         <Route path="technicians/:id" element={<TechnicianDetailPage />} />
         <Route path="service-jobs" element={<ServiceJobPage />} />
-        <Route path="service-jobs/new" element={<ServiceJobFormPage />} /> {/* <-- New Route */}
+        <Route path="service-jobs/new" element={<ServiceJobFormPage />} />
+        <Route path="service-jobs/:id" element={<ServiceJobDetailPage />} />
+        <Route path="clients/:phone/treatment-logs" element={<ClientTreatmentLogPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
