@@ -7,6 +7,7 @@ export default function Layout() {
         <h2>SB Pest Solutions and Treatment Tracker</h2>
         <nav style={{ display: "flex", gap: "15px", marginTop: "10px", flexWrap: "wrap" }}>
           <NavLink to="/" style={({ isActive }) => ({ color: isActive ? "#38bdf8" : "white", textDecoration: "none" })}>Home</NavLink>
+          <NavLink to="/dashboard" style={({ isActive }) => ({ color: isActive ? "#38bdf8" : "white", textDecoration: "none" })}>Dashboard</NavLink>
           <NavLink to="/clients" style={({ isActive }) => ({ color: isActive ? "#38bdf8" : "white", textDecoration: "none" })}>Clients</NavLink>
           <NavLink to="/technicians" style={({ isActive }) => ({ color: isActive ? "#38bdf8" : "white", textDecoration: "none" })}>Technicians</NavLink>
           <NavLink to="/treatment-types" style={({ isActive }) => ({ color: isActive ? "#38bdf8" : "white", textDecoration: "none" })}>Treatment Types</NavLink>

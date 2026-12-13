@@ -11,12 +11,14 @@ import ServiceJobPage from "./pages/ServiceJobPage";
 import ServiceJobFormPage from "./pages/ServiceJobFormPage";
 import ServiceJobDetailPage from "./pages/ServiceJobDetailPage";
 import ClientTreatmentLogPage from "./pages/ClientTreatmentLogPage";
+import DashboardPage from "./pages/DashboardPage";
 
 function App() {
   return (
     <Routes>
       <Route path="/" element={<Layout />}>
         <Route index element={<HomePage />} />
+        <Route path="dashboard" element={<DashboardPage />} />
         <Route path="treatment-types" element={<TreatmentTypePage />} />
         <Route path="vans" element={<VanPage />} />
         <Route path="clients" element={<ClientPage />} />
