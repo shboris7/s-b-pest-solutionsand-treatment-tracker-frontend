@@ -8,6 +8,7 @@ import ClientPage from "./pages/ClientPage";
 import TechnicianPage from "./pages/TechnicianPage";
 import TechnicianDetailPage from "./pages/TechnicianDetailPage";
 import ServiceJobPage from "./pages/ServiceJobPage";
+import ServiceJobFormPage from "./pages/ServiceJobFormPage"; // <-- New Import
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="technicians" element={<TechnicianPage />} />
         <Route path="technicians/:id" element={<TechnicianDetailPage />} />
         <Route path="service-jobs" element={<ServiceJobPage />} />
+        <Route path="service-jobs/new" element={<ServiceJobFormPage />} /> {/* <-- New Route */}
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
