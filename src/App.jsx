@@ -7,6 +7,7 @@ import VanPage from "./pages/VanPage";
 import ClientPage from "./pages/ClientPage";
 import TechnicianPage from "./pages/TechnicianPage";
 import TechnicianDetailPage from "./pages/TechnicianDetailPage";
+import ServiceJobPage from "./pages/ServiceJobPage";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <Route path="clients" element={<ClientPage />} />
         <Route path="technicians" element={<TechnicianPage />} />
         <Route path="technicians/:id" element={<TechnicianDetailPage />} />
+        <Route path="service-jobs" element={<ServiceJobPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
